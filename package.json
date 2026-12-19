@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/roblox-lua-promise",
-	"version": "3.5.0-ts.2",
+	"version": "3.5.2-ts.1",
 	"description": "An implementation of `Promise` similar to Promise/A+.",
 	"main": "lib/init.lua",
 	"types": "lib/index.d.ts",
